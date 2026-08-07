@@ -47,7 +47,7 @@ export function storeAuth(token: string, profile: UserProfile): void {
 export async function logout(): Promise<void> {
   if (!isBrowser()) return;
   try {
-    await fetch(`${process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:5000"}/api/auth/logout`, {
+    await fetch(`${process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:5001"}/api/auth/logout`, {
       method: "POST",
       credentials: "include",
     });

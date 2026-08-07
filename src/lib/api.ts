@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:5000",
+  baseURL: process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:5001",
   timeout: 90_000,
   // withCredentials sends the HttpOnly auth_token cookie on every request.
   // The backend reads it in require_auth; no Authorization header is needed.

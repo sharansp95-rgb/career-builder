@@ -14,7 +14,7 @@ export type TrackerBoard = Record<TrackerColumn, TrackerJob[]>;
 
 export const COLUMNS: TrackerColumn[] = ["Saved", "Applied", "Interview", "Offer/Rejected"];
 
-const API = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:5000";
+const API = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:5001";
 
 function authHeaders(): HeadersInit {
   const token = typeof window !== "undefined" ? (localStorage.getItem("auth_jwt") ?? "") : "";

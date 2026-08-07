@@ -210,7 +210,7 @@ function ProfileContent() {
                 Replace Resume
               </Link>
               <a
-                href={`${process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:5000"}/api/resume/download`}
+                href={`${process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:5001"}/api/resume/download`}
                 className="w-full flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-accent/10 hover:bg-accent/20 text-accent text-sm font-semibold transition-colors"
               >
                 <Download className="w-4 h-4" />

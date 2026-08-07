@@ -7,7 +7,7 @@ import { signIn, useSession } from "next-auth/react";
 import { Briefcase, Loader2, Eye, EyeOff } from "lucide-react";
 import { storeAuth, getRedirectForRole, isLoggedIn, getUserProfile } from "@/lib/auth";
 
-const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5001";
 
 function LoginContent() {
   const router       = useRouter();

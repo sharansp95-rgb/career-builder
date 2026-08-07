@@ -2,21 +2,22 @@ import NextAuth from "next-auth";
 import Google from "next-auth/providers/google";
 
 export const { handlers, signIn, signOut, auth } = NextAuth({
-  secret: process.env.NEXTAUTH_SECRET,
+  secret: process.env.NEXTAUTH_SECRET || process.env.AUTH_SECRET || "career_builder_nextauth_default_secret_key_2026_minimum_32_chars",
   providers: [
-    Google({
-      clientId: process.env.GOOGLE_CLIENT_ID,
-      clientSecret: process.env.GOOGLE_CLIENT_SECRET,
-      // Bypass OIDC discovery: Next.js 16's patched fetch fails on the
-      // outbound request to accounts.google.com/.well-known/openid-configuration.
-      // Providing explicit endpoints skips discovery entirely.
-      authorization: {
-        url: "https://accounts.google.com/o/oauth2/v2/auth",
-        params: { scope: "openid email profile" },
-      },
-      token: "https://oauth2.googleapis.com/token",
-      userinfo: "https://openidconnect.googleapis.com/v1/userinfo",
-    }),
+    ...(process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET
+      ? [
+          Google({
+            clientId: process.env.GOOGLE_CLIENT_ID,
+            clientSecret: process.env.GOOGLE_CLIENT_SECRET,
+            authorization: {
+              url: "https://accounts.google.com/o/oauth2/v2/auth",
+              params: { scope: "openid email profile" },
+            },
+            token: "https://oauth2.googleapis.com/token",
+            userinfo: "https://openidconnect.googleapis.com/v1/userinfo",
+          }),
+        ]
+      : []),
   ],
   pages: {
     signIn: "/login",

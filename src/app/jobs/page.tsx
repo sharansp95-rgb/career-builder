@@ -307,7 +307,7 @@ function JobsContent() {
         keyword: data.keyword ?? "",
       }));
     } catch {
-      setError("Failed to reach the backend. Please ensure it is running on port 5000.");
+      setError("Failed to reach the backend. Please ensure it is running on port 5001.");
     }
   }, []);
 

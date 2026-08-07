@@ -31,7 +31,7 @@ export function AuthSync() {
     const googleIdToken = (session as any).googleIdToken as string | null;
     if (!googleIdToken) return;
 
-    const apiUrl = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:5000";
+    const apiUrl = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:5001";
 
     fetch(`${apiUrl}/api/auth/google`, {
       method:      "POST",

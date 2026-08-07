@@ -6,7 +6,7 @@ import Link from "next/link";
 import { Loader2, CheckCircle, XCircle } from "lucide-react";
 import { storeAuth, getRedirectForRole } from "@/lib/auth";
 
-const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5001";
 
 function VerifyEmailContent() {
   const searchParams = useSearchParams();

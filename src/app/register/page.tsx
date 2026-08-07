@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import { UserPlus, Briefcase, UserSearch, Loader2, Eye, EyeOff, Mail } from "lucide-react";
 import { storeAuth, getRedirectForRole } from "@/lib/auth";
 
-const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5001";
 
 function getStrength(pw: string): { level: 0 | 1 | 2 | 3; label: string; color: string } {
   let score = 0;
