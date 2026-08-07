@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "title": "Senior Frontend Engineer",
+    "company": "TCS",
+    "location": "Bangalore",
+    "description": "We are looking for a Senior Frontend Engineer with deep expertise in React, Next.js, and modern CSS frameworks like Tailwind CSS. Experience with state management and building scalable UI components is essential.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Frontend%20Engineer%20TCS&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Frontend%20Engineer%20TCS&location=Bangalore"
+  },
+  {
+    "id": 2,
+    "title": "React Developer",
+    "company": "Infosys",
+    "location": "Mumbai",
+    "description": "Seeking a React Developer to join our core product team. You will be dealing with complex component logic, React hooks, REST APIs, and performance optimization in large single page applications.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=React%20Developer%20Infosys&location=Mumbai",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=React%20Developer%20Infosys&location=Mumbai"
+  },
+  {
+    "id": 3,
+    "title": "Full Stack Developer",
+    "company": "Razorpay",
+    "location": "Pune",
+    "description": "Looking for a Full Stack Developer skilled in Node.js, Express, React, and PostgreSQL. You will build and maintain APIs, integrate third-party services, and work on frontend features.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Full%20Stack%20Developer%20Razorpay&location=Pune",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Full%20Stack%20Developer%20Razorpay&location=Pune"
+  },
+  {
+    "id": 4,
+    "title": "Web Developer (React/Next.js)",
+    "company": "Wipro",
+    "location": "Hyderabad",
+    "description": "Join our agency! We need a Web Developer who excels at translating Figma designs into responsive Next.js pages using Tailwind CSS and Framer Motion for animations.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Web%20Developer%20%28React/Next.js%29%20Wipro&location=Hyderabad",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Web%20Developer%20%28React/Next.js%29%20Wipro&location=Hyderabad"
+  },
+  {
+    "id": 5,
+    "title": "UI/UX Developer",
+    "company": "Swiggy",
+    "location": "Chennai",
+    "description": "We need a hybrid designer and developer. Proficiency in CSS animations, accessibility standards, frontend testing frameworks, and Javascript is required.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=UI/UX%20Developer%20Swiggy&location=Chennai",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=UI/UX%20Developer%20Swiggy&location=Chennai"
+  },
+  {
+    "id": 6,
+    "title": "Frontend Team Lead",
+    "company": "Zepto",
+    "location": "Delhi",
+    "description": "Leadership role for an experienced frontend architect. Expertise in TypeScript, Next.js App Router, performance auditing, and mentoring junior engineers.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Frontend%20Team%20Lead%20Zepto&location=Delhi",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Frontend%20Team%20Lead%20Zepto&location=Delhi"
+  },
+  {
+    "id": 7,
+    "title": "Data Scientist",
+    "company": "TCS",
+    "location": "Bangalore",
+    "description": "Looking for a Data Scientist familiar with Python, pandas, scikit-learn, and NLP libraries like spaCy and NLTK. Experience with transformer models is a plus.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Data%20Scientist%20TCS&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Data%20Scientist%20TCS&location=Bangalore"
+  },
+  {
+    "id": 8,
+    "title": "Backend Python Developer",
+    "company": "Razorpay",
+    "location": "Bangalore",
+    "description": "We are seeking a backend developer proficient in Python, Flask, FastAPI, and working with complex database queries, SQLAlchemy, and microservices architecture.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Backend%20Python%20Developer%20Razorpay&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Backend%20Python%20Developer%20Razorpay&location=Bangalore"
+  },
+  {
+    "id": 9,
+    "title": "Java Developer",
+    "company": "HCL Technologies",
+    "location": "Noida",
+    "description": "HCL Technologies is hiring a Java Developer with strong hands-on experience in Java 11+, Spring Boot, microservices, REST APIs, and SQL. The role involves designing scalable backend services, writing unit tests with JUnit, and collaborating with cross-functional Agile teams.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Java%20Developer%20HCL%20Technologies&location=Noida",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Java%20Developer%20HCL%20Technologies&location=Noida"
+  },
+  {
+    "id": 10,
+    "title": "Python Developer",
+    "company": "Tech Mahindra",
+    "location": "Pune",
+    "description": "Tech Mahindra is looking for a Python Developer experienced in Django or Flask, REST API development, PostgreSQL, and Docker. You will build backend services for enterprise clients, write clean testable code, and participate in CI/CD pipelines.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Python%20Developer%20Tech%20Mahindra&location=Pune",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Python%20Developer%20Tech%20Mahindra&location=Pune"
+  },
+  {
+    "id": 11,
+    "title": "Data Analyst",
+    "company": "Mphasis",
+    "location": "Bangalore",
+    "description": "Mphasis seeks a Data Analyst with expertise in Python, pandas, SQL, and data visualisation tools like Tableau or Power BI. You will analyse large datasets, produce business insights, and automate reporting workflows using Python scripts.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Data%20Analyst%20Mphasis&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Data%20Analyst%20Mphasis&location=Bangalore"
+  },
+  {
+    "id": 12,
+    "title": "QA Engineer",
+    "company": "Mindtree",
+    "location": "Hyderabad",
+    "description": "Mindtree is hiring a QA Engineer skilled in Selenium, Python or Java, REST API testing, and CI/CD integration. You will write automated test suites, maintain regression packs, and ensure release quality across web and mobile platforms.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=QA%20Engineer%20Mindtree&location=Hyderabad",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=QA%20Engineer%20Mindtree&location=Hyderabad"
+  },
+  {
+    "id": 13,
+    "title": "DevOps Engineer",
+    "company": "HCL Technologies",
+    "location": "Bangalore",
+    "description": "HCL Technologies needs a DevOps Engineer with deep experience in Docker, Kubernetes, AWS, Terraform, and Jenkins. The role covers infrastructure-as-code, CI/CD pipeline management, and cloud cost optimisation for large-scale systems.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=DevOps%20Engineer%20HCL%20Technologies&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=DevOps%20Engineer%20HCL%20Technologies&location=Bangalore"
+  },
+  {
+    "id": 14,
+    "title": "Android Developer",
+    "company": "Tech Mahindra",
+    "location": "Chennai",
+    "description": "Tech Mahindra requires an Android Developer proficient in Kotlin, Android SDK, REST APIs, Firebase, and MVVM architecture. You will build and ship consumer apps on the Google Play Store and work with product managers on feature delivery.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Android%20Developer%20Tech%20Mahindra&location=Chennai",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Android%20Developer%20Tech%20Mahindra&location=Chennai"
+  },
+  {
+    "id": 15,
+    "title": "Java Spring Boot Developer",
+    "company": "Wipro",
+    "location": "Bangalore",
+    "description": "Wipro is seeking a Java Spring Boot Developer to design and develop microservices using Spring Boot, Hibernate, PostgreSQL, and Kafka. You will work with distributed systems, implement security best practices, and contribute to architecture reviews.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Java%20Spring%20Boot%20Developer%20Wipro&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Java%20Spring%20Boot%20Developer%20Wipro&location=Bangalore"
+  },
+  {
+    "id": 16,
+    "title": "Python Data Engineer",
+    "company": "Mphasis",
+    "location": "Mumbai",
+    "description": "Mphasis is hiring a Python Data Engineer to build ETL pipelines using Apache Spark, AWS Glue, and Python. The role involves working with large-scale data warehouses, optimising SQL queries on Redshift, and maintaining data quality standards.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Python%20Data%20Engineer%20Mphasis&location=Mumbai",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Python%20Data%20Engineer%20Mphasis&location=Mumbai"
+  },
+  {
+    "id": 17,
+    "title": "Frontend Developer",
+    "company": "Ola",
+    "location": "Bangalore",
+    "description": "Ola is hiring a Frontend Developer to build responsive web interfaces using React, TypeScript, and Tailwind CSS. You will collaborate with designers on pixel-perfect implementations, optimise page load performance, and write unit tests using Jest and React Testing Library.",
+    "source": "Internshala",
+    "applyUrl": "https://internshala.com/jobs/frontend-developer-jobs/",
+    "url": "https://internshala.com/jobs/frontend-developer-jobs/"
+  },
+  {
+    "id": 18,
+    "title": "React Developer Intern",
+    "company": "Meesho",
+    "location": "Bangalore",
+    "description": "Meesho offers a React Developer Internship for candidates with solid knowledge of React hooks, component design, REST API integration, and Git workflows. You will work directly on the seller dashboard and contribute to A/B testing experiments.",
+    "source": "Internshala",
+    "applyUrl": "https://internshala.com/jobs/react-developer-intern-jobs/",
+    "url": "https://internshala.com/jobs/react-developer-intern-jobs/"
+  },
+  {
+    "id": 19,
+    "title": "Machine Learning Engineer",
+    "company": "Byju's",
+    "location": "Bangalore",
+    "description": "Byju's is looking for a Machine Learning Engineer with experience in Python, TensorFlow or PyTorch, scikit-learn, and NLP techniques. You will build recommendation models for personalised learning paths, evaluate model metrics, and deploy models using Flask APIs.",
+    "source": "Internshala",
+    "applyUrl": "https://internshala.com/jobs/machine-learning-engineer-jobs/",
+    "url": "https://internshala.com/jobs/machine-learning-engineer-jobs/"
+  },
+  {
+    "id": 20,
+    "title": "Full Stack Developer",
+    "company": "Freshworks",
+    "location": "Chennai",
+    "description": "Freshworks is hiring a Full Stack Developer with experience in Node.js, React, MongoDB, and REST APIs. You will own end-to-end feature development for the CRM product, write integration tests, and contribute to code reviews in a fast-paced startup environment.",
+    "source": "Internshala",
+    "applyUrl": "https://internshala.com/jobs/full-stack-developer-jobs/",
+    "url": "https://internshala.com/jobs/full-stack-developer-jobs/"
+  },
+  {
+    "id": 21,
+    "title": "Mobile App Developer",
+    "company": "Nykaa",
+    "location": "Mumbai",
+    "description": "Nykaa is seeking a Mobile App Developer experienced in React Native or Flutter, REST APIs, Firebase, and app store deployment. You will build cross-platform mobile features for the Nykaa shopping app and collaborate with UX designers.",
+    "source": "Internshala",
+    "applyUrl": "https://internshala.com/jobs/mobile-app-developer-jobs/",
+    "url": "https://internshala.com/jobs/mobile-app-developer-jobs/"
+  },
+  {
+    "id": 22,
+    "title": "React Native Developer",
+    "company": "Flipkart",
+    "location": "Bangalore",
+    "description": "Flipkart is hiring a React Native Developer to build and maintain mobile features for millions of users. Strong knowledge of React Native, Redux, TypeScript, REST APIs, and performance profiling is required. Experience with Android and iOS release pipelines is a plus.",
+    "source": "Internshala",
+    "applyUrl": "https://internshala.com/jobs/react-native-developer-jobs/",
+    "url": "https://internshala.com/jobs/react-native-developer-jobs/"
+  },
+  {
+    "id": 23,
+    "title": "Angular Developer",
+    "company": "Cognizant",
+    "location": "Pune",
+    "description": "Cognizant is hiring an Angular Developer with strong skills in Angular 14+, TypeScript, RxJS, NgRx, and REST API integration. You will build scalable enterprise dashboards and collaborate with backend Java teams to deliver end-to-end features.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Angular%20Developer%20Cognizant&location=Pune",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Angular%20Developer%20Cognizant&location=Pune"
+  },
+  {
+    "id": 24,
+    "title": "Vue.js Developer",
+    "company": "Zoho",
+    "location": "Chennai",
+    "description": "Zoho is looking for a Vue.js Developer to build modern SPA modules for the Zoho Suite. Proficiency in Vue 3, Pinia, Vite, REST APIs, and unit testing with Vitest is required.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Vue.js%20Developer%20Zoho&location=Chennai",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Vue.js%20Developer%20Zoho&location=Chennai"
+  },
+  {
+    "id": 25,
+    "title": "Node.js Backend Developer",
+    "company": "PhonePe",
+    "location": "Bangalore",
+    "description": "PhonePe is hiring a Node.js Backend Developer to build high-throughput payment APIs. You should have strong experience with Node.js, Express, Redis, PostgreSQL, and event-driven architecture with Kafka.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Node.js%20Backend%20Developer%20PhonePe&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Node.js%20Backend%20Developer%20PhonePe&location=Bangalore"
+  },
+  {
+    "id": 26,
+    "title": "Go (Golang) Developer",
+    "company": "Paytm",
+    "location": "Noida",
+    "description": "Paytm is seeking a Go Developer to build microservices for the payments platform. Expertise in Go, gRPC, Protobuf, Kubernetes, and distributed tracing with OpenTelemetry is expected.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Go%20Developer%20Paytm&location=Noida",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Go%20Developer%20Paytm&location=Noida"
+  },
+  {
+    "id": 27,
+    "title": "Cloud Solutions Architect",
+    "company": "Infosys",
+    "location": "Hyderabad",
+    "description": "Infosys is hiring a Cloud Solutions Architect with expertise in AWS (EC2, S3, Lambda, RDS), Terraform, and multi-region architecture design. You will lead cloud migration projects and work with enterprise clients.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Cloud%20Solutions%20Architect%20Infosys&location=Hyderabad",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Cloud%20Solutions%20Architect%20Infosys&location=Hyderabad"
+  },
+  {
+    "id": 28,
+    "title": "AWS Cloud Engineer",
+    "company": "Accenture",
+    "location": "Bangalore",
+    "description": "Accenture is looking for an AWS Cloud Engineer proficient in EC2, VPC, IAM, CloudFormation, and Lambda. The role involves designing secure, scalable cloud infrastructures for global enterprise clients and automating deployments using CI/CD.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=AWS%20Cloud%20Engineer%20Accenture&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=AWS%20Cloud%20Engineer%20Accenture&location=Bangalore"
+  },
+  {
+    "id": 29,
+    "title": "Azure DevOps Engineer",
+    "company": "Capgemini",
+    "location": "Mumbai",
+    "description": "Capgemini needs an Azure DevOps Engineer with experience in Azure Pipelines, ARM templates, Bicep, AKS, and Azure Monitor. You will implement DevSecOps best practices and manage production Kubernetes clusters on Azure.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Azure%20DevOps%20Engineer%20Capgemini&location=Mumbai",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Azure%20DevOps%20Engineer%20Capgemini&location=Mumbai"
+  },
+  {
+    "id": 30,
+    "title": "GCP Data Engineer",
+    "company": "Deloitte",
+    "location": "Bangalore",
+    "description": "Deloitte is hiring a GCP Data Engineer with hands-on experience in BigQuery, Dataflow, Pub/Sub, and Cloud Composer. You will design and maintain large-scale data pipelines and work with the analytics team to deliver data products.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=GCP%20Data%20Engineer%20Deloitte&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=GCP%20Data%20Engineer%20Deloitte&location=Bangalore"
+  },
+  {
+    "id": 31,
+    "title": "iOS Developer",
+    "company": "Zomato",
+    "location": "Gurugram",
+    "description": "Zomato is seeking an iOS Developer with strong skills in Swift, UIKit, SwiftUI, Core Data, and Combine. You will own feature development for the Zomato consumer iOS app and collaborate closely with the design and backend teams.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=iOS%20Developer%20Zomato&location=Gurugram",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=iOS%20Developer%20Zomato&location=Gurugram"
+  },
+  {
+    "id": 32,
+    "title": "Senior Android Developer",
+    "company": "CRED",
+    "location": "Bangalore",
+    "description": "CRED is hiring a Senior Android Developer with expertise in Kotlin, Jetpack Compose, Coroutines, Hilt, and Clean Architecture. You will lead feature squads and own the complete lifecycle of high-impact Android features.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Android%20Developer%20CRED&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Android%20Developer%20CRED&location=Bangalore"
+  },
+  {
+    "id": 33,
+    "title": "ML Engineer",
+    "company": "Google India",
+    "location": "Hyderabad",
+    "description": "Google India is looking for an ML Engineer with experience in TensorFlow, Keras, feature engineering, model deployment on GCP Vertex AI, and A/B experimentation. You will build ML systems that serve billions of users.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=ML%20Engineer%20Google%20India&location=Hyderabad",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=ML%20Engineer%20Google%20India&location=Hyderabad"
+  },
+  {
+    "id": 34,
+    "title": "Deep Learning Engineer",
+    "company": "Samsung R&D",
+    "location": "Bangalore",
+    "description": "Samsung R&D Institute India is hiring a Deep Learning Engineer with expertise in PyTorch, CNNs, Transformers, ONNX, and model quantisation. You will optimise neural networks for on-device inference on Galaxy devices.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Deep%20Learning%20Engineer%20Samsung&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Deep%20Learning%20Engineer%20Samsung&location=Bangalore"
+  },
+  {
+    "id": 35,
+    "title": "Data Science Lead",
+    "company": "Amazon India",
+    "location": "Bangalore",
+    "description": "Amazon India is seeking a Data Science Lead to drive ML initiatives across the supply chain. Proficiency in Python, PySpark, XGBoost, statistical modelling, and communicating insights to senior stakeholders is required.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Data%20Science%20Lead%20Amazon%20India&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Data%20Science%20Lead%20Amazon%20India&location=Bangalore"
+  },
+  {
+    "id": 36,
+    "title": "Site Reliability Engineer",
+    "company": "Atlassian",
+    "location": "Bangalore",
+    "description": "Atlassian is hiring an SRE to maintain the reliability of Jira and Confluence at scale. You will work with Kubernetes, Prometheus, Grafana, PagerDuty, and conduct blameless post-mortems to drive system improvements.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Site%20Reliability%20Engineer%20Atlassian&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Site%20Reliability%20Engineer%20Atlassian&location=Bangalore"
+  },
+  {
+    "id": 37,
+    "title": "Kubernetes Platform Engineer",
+    "company": "Nutanix",
+    "location": "Pune",
+    "description": "Nutanix is hiring a Platform Engineer with deep Kubernetes experience including Helm, Operators, RBAC, network policies, and multi-cluster management. You will build the internal developer platform used by 500+ engineers.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Kubernetes%20Platform%20Engineer%20Nutanix&location=Pune",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Kubernetes%20Platform%20Engineer%20Nutanix&location=Pune"
+  },
+  {
+    "id": 38,
+    "title": "Full Stack Java Developer",
+    "company": "Oracle India",
+    "location": "Hyderabad",
+    "description": "Oracle India is looking for a Full Stack Java Developer with experience in Java Spring Boot, React, Oracle DB, and REST microservices. You will contribute to the Oracle Fusion Cloud ERP product used by enterprise customers worldwide.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Full%20Stack%20Java%20Developer%20Oracle&location=Hyderabad",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Full%20Stack%20Java%20Developer%20Oracle&location=Hyderabad"
+  },
+  {
+    "id": 39,
+    "title": ".NET Developer",
+    "company": "LTIMindtree",
+    "location": "Mumbai",
+    "description": "LTIMindtree is hiring a .NET Developer proficient in C#, ASP.NET Core, Entity Framework, Azure, and SQL Server. You will build backend services for enterprise banking clients and participate in code reviews and sprint planning.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=.NET%20Developer%20LTIMindtree&location=Mumbai",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=.NET%20Developer%20LTIMindtree&location=Mumbai"
+  },
+  {
+    "id": 40,
+    "title": "Senior QA Automation Engineer",
+    "company": "Thoughtworks",
+    "location": "Bangalore",
+    "description": "Thoughtworks is hiring a Senior QA Automation Engineer to build robust test frameworks using Selenium, Cypress, Playwright, and Python. You will champion quality practices, mentor junior QA engineers, and embed quality into CI/CD pipelines.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20QA%20Automation%20Engineer%20Thoughtworks&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20QA%20Automation%20Engineer%20Thoughtworks&location=Bangalore"
+  },
+  {
+    "id": 41,
+    "title": "iOS Swift Developer",
+    "company": "Flipkart",
+    "location": "Bangalore",
+    "description": "Flipkart is seeking an iOS Swift Developer to work on the Flipkart app, used by 400M+ users. Strong skills in Swift, UIKit, XCTest, CocoaPods, and performance profiling with Instruments are essential.",
+    "source": "Internshala",
+    "applyUrl": "https://internshala.com/jobs/ios-developer-jobs/",
+    "url": "https://internshala.com/jobs/ios-developer-jobs/"
+  },
+  {
+    "id": 42,
+    "title": "Android Kotlin Developer",
+    "company": "Paytm",
+    "location": "Noida",
+    "description": "Paytm is hiring an Android Kotlin Developer to build the wallet and UPI payment flows. Expertise in Kotlin, Jetpack (Room, ViewModel, Navigation), Retrofit, and Espresso testing is required.",
+    "source": "Internshala",
+    "applyUrl": "https://internshala.com/jobs/android-developer-jobs/",
+    "url": "https://internshala.com/jobs/android-developer-jobs/"
+  },
+  {
+    "id": 43,
+    "title": "Data Science Engineer",
+    "company": "Mu Sigma",
+    "location": "Bangalore",
+    "description": "Mu Sigma is hiring a Data Science Engineer with skills in Python, SQL, machine learning algorithms, data wrangling, and business analytics. You will work on decision science projects for Fortune 500 clients across healthcare and FMCG.",
+    "source": "Internshala",
+    "applyUrl": "https://internshala.com/jobs/data-science-jobs/",
+    "url": "https://internshala.com/jobs/data-science-jobs/"
+  },
+  {
+    "id": 44,
+    "title": "NLP Research Engineer",
+    "company": "Microsoft India",
+    "location": "Hyderabad",
+    "description": "Microsoft India is seeking an NLP Research Engineer with expertise in Hugging Face Transformers, BERT fine-tuning, named entity recognition, and LLM prompt engineering. You will work on AI features for Microsoft 365 Copilot.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=NLP%20Research%20Engineer%20Microsoft%20India&location=Hyderabad",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=NLP%20Research%20Engineer%20Microsoft%20India&location=Hyderabad"
+  },
+  {
+    "id": 45,
+    "title": "Cloud Infrastructure Engineer",
+    "company": "Walmart Global Tech",
+    "location": "Bangalore",
+    "description": "Walmart Global Tech is hiring a Cloud Infrastructure Engineer with experience in Terraform, Ansible, GCP, and monitoring with Datadog. You will manage petabyte-scale infrastructure supporting e-commerce operations globally.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Cloud%20Infrastructure%20Engineer%20Walmart&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Cloud%20Infrastructure%20Engineer%20Walmart&location=Bangalore"
+  },
+  {
+    "id": 46,
+    "title": "Backend Node.js Developer",
+    "company": "ShareChat",
+    "location": "Bangalore",
+    "description": "ShareChat is seeking a Backend Node.js Developer to build APIs serving 300M+ monthly active users. Skills required: Node.js, TypeScript, MySQL, Redis, Kafka, and microservices patterns.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Backend%20Node.js%20Developer%20ShareChat&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Backend%20Node.js%20Developer%20ShareChat&location=Bangalore"
+  },
+  {
+    "id": 47,
+    "title": "MERN Stack Developer",
+    "company": "Vedantu",
+    "location": "Bangalore",
+    "description": "Vedantu is hiring a MERN Stack Developer to build the live tutoring platform. You will work with MongoDB, Express, React, Node.js, WebSockets, and WebRTC to deliver real-time classroom features.",
+    "source": "Internshala",
+    "applyUrl": "https://internshala.com/jobs/mern-stack-developer-jobs/",
+    "url": "https://internshala.com/jobs/mern-stack-developer-jobs/"
+  },
+  {
+    "id": 48,
+    "title": "DevOps / Platform Engineer",
+    "company": "Dream11",
+    "location": "Mumbai",
+    "description": "Dream11 needs a DevOps Platform Engineer to manage AWS infrastructure for peak traffic of 100M concurrent users during IPL. Expertise in Terraform, EKS, ArgoCD, and Prometheus-based alerting is essential.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=DevOps%20Platform%20Engineer%20Dream11&location=Mumbai",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=DevOps%20Platform%20Engineer%20Dream11&location=Mumbai"
+  },
+  {
+    "id": 49,
+    "title": "MLOps Engineer",
+    "company": "Myntra",
+    "location": "Bangalore",
+    "description": "Myntra is hiring an MLOps Engineer to build the model serving infrastructure for fashion recommendation. Skills required: Kubeflow, MLflow, Docker, Kubernetes, Python, and CI/CD for ML pipelines.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=MLOps%20Engineer%20Myntra&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=MLOps%20Engineer%20Myntra&location=Bangalore"
+  },
+  {
+    "id": 50,
+    "title": "QA Lead — Mobile",
+    "company": "Ola Electric",
+    "location": "Bangalore",
+    "description": "Ola Electric is seeking a QA Lead for mobile platforms. You will define quality strategy, lead automation using Appium and XCUITest, establish performance benchmarks, and mentor a team of 5 QA engineers.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=QA%20Lead%20Ola%20Electric&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=QA%20Lead%20Ola%20Electric&location=Bangalore"
+  },
+  {
+    "id": 51,
+    "title": "Flutter Developer",
+    "company": "Groww",
+    "location": "Bangalore",
+    "description": "Groww is hiring a Flutter Developer to build cross-platform investment features for 50M+ users. Expertise in Dart, Flutter, Bloc/Riverpod state management, REST APIs, and performance profiling is required.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Flutter%20Developer%20Groww&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Flutter%20Developer%20Groww&location=Bangalore"
+  },
+  {
+    "id": 52,
+    "title": "Senior Data Scientist — Recommendations",
+    "company": "Spotify India",
+    "location": "Bangalore",
+    "description": "Spotify India is seeking a Senior Data Scientist to improve the Discover Weekly and Daily Mix recommendation systems. Proficiency in collaborative filtering, Python, Spark, and A/B testing at scale is required.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Data%20Scientist%20Recommendations%20Spotify&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Data%20Scientist%20Recommendations%20Spotify&location=Bangalore"
+  },
+  {
+    "id": 53,
+    "title": "Rust Developer",
+    "company": "Ather Energy",
+    "location": "Bangalore",
+    "description": "Ather Energy is hiring a Rust Developer to build embedded vehicle firmware. Strong knowledge of Rust, embedded-hal, RTOS concepts, CAN bus protocols, and hardware-in-the-loop testing is required.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Rust%20Developer%20Ather%20Energy&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Rust%20Developer%20Ather%20Energy&location=Bangalore"
+  },
+  {
+    "id": 54,
+    "title": "Security Engineer",
+    "company": "Razorpay",
+    "location": "Bangalore",
+    "description": "Razorpay is hiring a Security Engineer to secure payment infrastructure. Skills required: OWASP Top 10 mitigations, penetration testing, Python scripting, AWS IAM hardening, and threat modelling.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Security%20Engineer%20Razorpay&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Security%20Engineer%20Razorpay&location=Bangalore"
+  },
+  {
+    "id": 55,
+    "title": "Backend Java Engineer",
+    "company": "MakeMyTrip",
+    "location": "Gurugram",
+    "description": "MakeMyTrip is looking for a Backend Java Engineer with Spring Boot, Microservices, Kafka, Redis, and MySQL expertise. You will build travel booking APIs handling millions of daily transactions.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Backend%20Java%20Engineer%20MakeMyTrip&location=Gurugram",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Backend%20Java%20Engineer%20MakeMyTrip&location=Gurugram"
+  },
+  {
+    "id": 56,
+    "title": "Cloud Native Developer",
+    "company": "IBM India",
+    "location": "Pune",
+    "description": "IBM India is seeking a Cloud Native Developer with expertise in containers, Kubernetes, OpenShift, Java or Go, and 12-factor app design. You will modernise legacy enterprise applications for hybrid cloud deployments.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Cloud%20Native%20Developer%20IBM%20India&location=Pune",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Cloud%20Native%20Developer%20IBM%20India&location=Pune"
+  },
+  {
+    "id": 57,
+    "title": "Computer Vision Engineer",
+    "company": "Niramai",
+    "location": "Bangalore",
+    "description": "Niramai is hiring a Computer Vision Engineer to work on AI-based cancer screening. Expertise in OpenCV, PyTorch, image segmentation, DICOM processing, and deploying models on embedded GPU devices is required.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Computer%20Vision%20Engineer%20Niramai&location=Bangalore",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Computer%20Vision%20Engineer%20Niramai&location=Bangalore"
+  },
+  {
+    "id": 58,
+    "title": "Blockchain Developer",
+    "company": "Polygon",
+    "location": "Mumbai",
+    "description": "Polygon is hiring a Blockchain Developer to build Layer 2 DeFi protocols. Strong knowledge of Solidity, Hardhat, ethers.js, Merkle proofs, ZK-SNARKs, and EVM internals is required.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Blockchain%20Developer%20Polygon&location=Mumbai",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Blockchain%20Developer%20Polygon&location=Mumbai"
+  },
+  {
+    "id": 59,
+    "title": "Backend Go Engineer",
+    "company": "BrowserStack",
+    "location": "Mumbai",
+    "description": "BrowserStack is hiring a Backend Go Engineer to build the test-infrastructure platform. Skills required: Go, gRPC, PostgreSQL, Redis, Docker, and designing high-availability distributed systems.",
+    "source": "LinkedIn",
+    "applyUrl": "https://www.linkedin.com/jobs/search/?keywords=Backend%20Go%20Engineer%20BrowserStack&location=Mumbai",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Backend%20Go%20Engineer%20BrowserStack&location=Mumbai"
+  },
+  {
+    "id": 60,
+    "title": "Full Stack Python + React Developer",
+    "company": "Hasura",
+    "location": "Bangalore",
+    "description": "Hasura is hiring a Full Stack Developer skilled in Python (FastAPI or Django), React, TypeScript, GraphQL, and PostgreSQL. You will build developer-facing product features and improve the Hasura Cloud console.",
+    "source": "Internshala",
+    "applyUrl": "https://internshala.com/jobs/full-stack-python-react-developer-jobs/",
+    "url": "https://internshala.com/jobs/full-stack-python-react-developer-jobs/"
+  }
+]

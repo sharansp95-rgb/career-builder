@@ -1,0 +1,14 @@
+.venv
+.venv_mac
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+*.log
+*.db-shm
+*.db-wal
+seed_harshad.py
+benchmark.py
+evaluate_model.py
+check_db.py
+tests/
